@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Vivek Virkar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="progressBar"></div>
+
+    <header>
+        <div class="container">
+            <div class="logo">Vivek<span class="highlight">Dev</span></div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="themeBtn" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                <div class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h1>My Portfolio</h1>
+            <p>Explore real-world software deployments, functional case reviews, and design products.</p>
+        </section>
+
+        <section class="portfolio-filter container">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="web">Websites</button>
+            <button class="filter-btn" data-filter="ui">UI Design</button>
+            <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+        </section>
+
+        <section class="portfolio-grid container">
+            <div class="portfolio-card web">
+                <div class="portfolio-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" alt="Restaurant Platform">
+                </div>
+                <div class="portfolio-content">
+                    <h3>Gourmet Hub</h3>
+                    <p>Modern responsive landing architecture and localized content management module for a premier culinary space.</p>
+                    <div class="portfolio-links">
+                        <a href="#" class="btn-text">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                        <a href="#" class="btn-text secondary">Case Study</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-card ecommerce">
+                <div class="portfolio-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="E-Commerce Ecosystem">
+                </div>
+                <div class="portfolio-content">
+                    <h3>Apex Retail Hub</h3>
+                    <p>End-to-end storefront configured with clean state structures, optimized search layers, and secure handling.</p>
+                    <div class="portfolio-links">
+                        <a href="#" class="btn-text">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                        <a href="#" class="btn-text secondary">Case Study</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-card ui">
+                <div class="portfolio-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="Dashboard Panel Layout">
+                </div>
+                <div class="portfolio-content">
+                    <h3>SaaS Metrics Board</h3>
+                    <p>Intricate UI layout mapping telemetry feeds, modular information structures, and responsive user settings.</p>
+                    <div class="portfolio-links">
+                        <a href="#" class="btn-text">View Design <i class="fas fa-palette"></i></a>
+                        <a href="#" class="btn-text secondary">Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-card web">
+                <div class="portfolio-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=600&q=80" alt="Fitness Funnel Layout">
+                </div>
+                <div class="portfolio-content">
+                    <h3>Pulse Academy</h3>
+                    <p>High-conversion conversion page integrated with custom subscription mechanisms and data analytics tracking hooks.</p>
+                    <div class="portfolio-links">
+                        <a href="#" class="btn-text">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                        <a href="#" class="btn-text secondary">Case Study</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-card ecommerce">
+                <div class="portfolio-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Boutique Shopping Application">
+                </div>
+                <div class="portfolio-content">
+                    <h3>Vogue Wardrobe</h3>
+                    <p>Mobile-first immersive web app designed with sub-second lazy image adjustments and structural filter states.</p>
+                    <div class="portfolio-links">
+                        <a href="#" class="btn-text">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                        <a href="#" class="btn-text secondary">Case Study</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-card ui">
+                <div class="portfolio-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=600&q=80" alt="Mobile Banking Interface">
+                </div>
+                <div class="portfolio-content">
+                    <h3>Fintech Fluid UI</h3>
+                    <p>Comprehensive design architecture prioritizing security data readouts and accessible transaction panels.</p>
+                    <div class="portfolio-links">
+                        <a href="#" class="btn-text">Preview Design <i class="fas fa-palette"></i></a>
+                        <a href="#" class="btn-text secondary">Details</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta container">
+            <div class="cta-content">
+                <h2>Have A Unique System Concept?</h2>
+                <p>Let's turn your abstract operational criteria into an elegant digital product asset.</p>
+                <a href="contact.html" class="btn light-btn">Start Project</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h3>Vivek Virkar</h3>
+            <p>Freelance Web Developer & UI Designer</p>
+            <div class="socials">
+                <a href="https://www.linkedin.com/in/vivek-virkar"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.github.com/vivekvirkar21"><i class="fab fa-github"></i></a>
+                <a href="contact.html"><i class="fab fa-signal-messenger"></i></a>
+            </div>
+            <p>© 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <button id="topBtn"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
